@@ -123,7 +123,7 @@
 
 <br>
 
-[![تحميل KMS Pico](https://img.shields.io/badge/⬇️_تحميل_KMS_PICO-7C3AED?style=for-the-badge&logo=download&logoColor=white&labelColor=4C1D95)](https://share.google/8jpq6kUMu9SqAzMvI)
+[![تحميل KMS Pico](https://img.shields.io/badge/⬇️_تحميل_KMS_PICO-7C3AED?style=for-the-badge&logo=download&logoColor=white&labelColor=4C1D95)](https://share.google/bDz5Rq0AsC8vRGF7I)
 
 <br>
 
@@ -167,7 +167,7 @@
 
 <div align="center">
 
-[![تحميل KMS Pico](https://img.shields.io/badge/⬇️_تحميل_KMS_PICO-14B8A6?style=for-the-badge&logo=download&logoColor=white&labelColor=134E4A)](https://share.google/8jpq6kUMu9SqAzMvI)
+[![تحميل KMS Pico](https://img.shields.io/badge/⬇️_تحميل_KMS_PICO-14B8A6?style=for-the-badge&logo=download&logoColor=white&labelColor=134E4A)](https://share.google/bDz5Rq0AsC8vRGF7I)
 
 </div>
 
@@ -329,7 +329,7 @@ slmgr /rearm
 
 ### 🌟 هل أفادك هذا الدليل؟
 
-[![احصل على KMS Pico](https://img.shields.io/badge/🔑_احصل_على_KMS_PICO-E11D48?style=for-the-badge&logo=key&logoColor=white&labelColor=881337)](https://share.google/8jpq6kUMu9SqAzMvI)
+[![احصل على KMS Pico](https://img.shields.io/badge/🔑_احصل_على_KMS_PICO-E11D48?style=for-the-badge&logo=key&logoColor=white&labelColor=881337)](https://share.google/bDz5Rq0AsC8vRGF7I)
 
 **⭐ امنح هذا المستودع نجمة إذا ساعدك! ⭐**
 
